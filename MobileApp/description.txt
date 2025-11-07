@@ -1,0 +1,11 @@
+E-Commerce Grocery Delivery Platform
+1. Authentication - email, password , Google Login
+2. Onbording Screens - login, sign up
+3. Forgot Password - OTP verification
+4. Home Page - 
+5. Add Things To Cart
+6. User Presistance
+7. Admin Side
+8. Payment Gateway
+9. Rate Limiting , React Query , other optimization queries
+10. Publish to App Store or Play Store
